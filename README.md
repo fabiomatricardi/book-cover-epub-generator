@@ -102,6 +102,8 @@ That build uses `base: './'` (works under the repo sub-path) and `VITE_STATIC_HO
 
 Deployment is handled by `.github/workflows/deploy-pages.yml` using `actions/upload-pages-artifact` + `actions/deploy-pages` on every push to `main`.
 
+One-time repository setup: **Settings → Pages → Build and deployment → Source = GitHub Actions**.
+
 ## Project structure
 
 ```
