@@ -1,0 +1,7 @@
+node_modules/
+dist/
+BookCoverGenerator-gh/dist/
+*.local
+.vite/
+.DS_Store
+Thumbs.db
